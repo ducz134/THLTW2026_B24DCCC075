@@ -43,6 +43,26 @@
 		component: './TodoList',
 	},
 
+	///////////////////////////////////
+	// BÀI THỰC HÀNH 01
+	{
+		path: '/bai-thuc-hanh-01',
+		name: 'Bài Thực Hành 01',
+		icon: 'EditOutlined',
+		routes: [
+			{
+				path: '/bai-thuc-hanh-01/bai-1',
+				name: 'Bài 1: Đoán số',
+				component: './BaiThucHanh01/Bai1',
+			},
+			{
+				path: '/bai-thuc-hanh-01/bai-2',
+				name: 'Bài 2: Tiến độ học tập',
+				component: './BaiThucHanh01/Bai2',
+			},
+		],
+	},
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
