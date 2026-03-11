@@ -101,3 +101,4 @@ const StudyProgress: React.FC = () => {
 };
 
 export default StudyProgress;
+
