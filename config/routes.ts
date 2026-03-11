@@ -113,6 +113,25 @@
 		layout: false,
 	},
 	{
-		component: './exception/404',
-	},
+        component: './exception/404',
+    },
+    ///////////////////////////////////
+    // BÀI THỰC HÀNH 02
+    {
+        path: '/bai-thuc-hanh-02',
+        name: 'Bài Thực Hành 02',
+        icon: 'CodeOutlined',
+        routes: [
+            {
+                path: '/bai-thuc-hanh-02/bai-1',
+                name: 'Bài 1: Oẳn Tù Tì',
+                component: '@/pages/BaiThucHanh02/Bai1',
+            },
+            {
+                path: '/bai-thuc-hanh-02/bai-2',
+                name: 'Bài 2: Ngân hàng câu hỏi',
+                component: '@/pages/BaiThucHanh02/Bai2',
+            },
+        ],
+    },
 ];
