@@ -134,4 +134,24 @@
             },
         ],
     },
+	//////////////////////////////////////////
+// BÀI THỰC HÀNH 03
+{
+  path: '/bai-thuc-hanh-03',
+  name: 'Bài Thực Hành 03',
+  icon: 'ScheduleOutlined', // Bạn có thể đổi icon tùy ý
+  routes: [
+    {
+      path: '/bai-thuc-hanh-03/bai-1',
+      name: 'Bài 1: Quản lý Nhân viên & Dịch vụ',
+      component: '@/pages/BaiThucHanh03/Bai1',
+    },
+    {
+      path: '/bai-thuc-hanh-03/bai-2',
+      name: 'Bài 2: Quản lý Lịch hẹn',
+      component: '@/pages/BaiThucHanh03/Bai2',
+    },
+  ],
+},
+
 ];
