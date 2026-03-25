@@ -1,4 +1,4 @@
-﻿export default [ 
+﻿export default [
 	{
 		path: '/user',
 		layout: false,
@@ -63,45 +63,60 @@
 		],
 	},
 
-    ///////////////////////////////////
-    // BÀI THỰC HÀNH 02
-    {
-        path: '/bai-thuc-hanh-02',
-        name: 'Bài Thực Hành 02',
-        icon: 'CodeOutlined',
-        routes: [
-            {
-                path: '/bai-thuc-hanh-02/bai-1',
-                name: 'Bài 1: Oẳn Tù Tì',
-                component: './BaiThucHanh02/Bai1', // Đổi về ./ cho an toàn
-            },
-            {
-                path: '/bai-thuc-hanh-02/bai-2',
-                name: 'Bài 2: Ngân hàng câu hỏi',
-                component: './BaiThucHanh02/Bai2',
-            },
-        ],
-    },
+	///////////////////////////////////
+	// BÀI THỰC HÀNH 02
+	{
+		path: '/bai-thuc-hanh-02',
+		name: 'Bài Thực Hành 02',
+		icon: 'CodeOutlined',
+		routes: [
+			{
+				path: '/bai-thuc-hanh-02/bai-1',
+				name: 'Bài 1: Oẳn Tù Tì',
+				component: './BaiThucHanh02/Bai1',
+			},
+			{
+				path: '/bai-thuc-hanh-02/bai-2',
+				name: 'Bài 2: Ngân hàng câu hỏi',
+				component: './BaiThucHanh02/Bai2',
+			},
+		],
+	},
 
 	//////////////////////////////////////////
-    // BÀI THỰC HÀNH 03
-    {
-        path: '/bai-thuc-hanh-03',
-        name: 'Bài Thực Hành 03',
-        icon: 'ScheduleOutlined',
-        routes: [
-            {
-                path: '/bai-thuc-hanh-03/bai-1',
-                name: 'Bài 1: Quản lý Nhân viên & Dịch vụ',
-                component: './BaiThucHanh03/Bai1',
-            },
-            {
-                path: '/bai-thuc-hanh-03/bai-2',
-                name: 'Bài 2: Quản lý Lịch hẹn',
-                component: './BaiThucHanh03/Bai2',
-            },
-        ],
-    },
+	// BÀI THỰC HÀNH 03
+	{
+		path: '/bai-thuc-hanh-03',
+		name: 'Bài Thực Hành 03',
+		icon: 'ScheduleOutlined',
+		routes: [
+			{
+				path: '/bai-thuc-hanh-03/bai-1',
+				name: 'Bài 1: Quản lý Nhân viên & Dịch vụ',
+				component: './BaiThucHanh03/Bai1',
+			},
+			{
+				path: '/bai-thuc-hanh-03/bai-2',
+				name: 'Bài 2: Quản lý Lịch hẹn',
+				component: './BaiThucHanh03/Bai2',
+			},
+		],
+	},
+
+	//////////////////////////////////////////
+	// BÀI THỰC HÀNH 04
+	{
+		path: '/bai-thuc-hanh-04',
+		name: 'Bài Thực Hành 04',
+		icon: 'SolutionOutlined', 
+		routes: [
+			{
+				path: '/bai-thuc-hanh-04/bai-1',
+				name: 'Bài 1: Quản lý Sổ gốc',
+				component: './BaiThucHanh04', n
+			},
+		],
+	},
 
 	{
 		path: '/notification',
@@ -138,8 +153,7 @@
 		component: './exception/DangCapNhat',
 		layout: false,
 	},
-
 	{
-        component: './exception/404',
-    },
+		component: './exception/404',
+	},
 ];
