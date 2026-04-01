@@ -113,7 +113,22 @@
 			{
 				path: '/bai-thuc-hanh-04/bai-1',
 				name: 'Bài 1: Quản lý Sổ gốc',
-				component: './BaiThucHanh04', n
+				component: './BaiThucHanh04', 
+			},
+		],
+	},
+
+	//////////////////////////////////////////
+	// BÀI THỰC HÀNH 05
+	{
+		path: '/bai-thuc-hanh-05',
+		name: 'Bài Thực Hành 05',
+		icon: 'ProjectOutlined', 
+		routes: [
+			{
+				path: '/bai-thuc-hanh-05',
+				name: 'Bài 1: [Tên bài tập]',
+				component: './BaiThucHanh05', 
 			},
 		],
 	},
