@@ -25,18 +25,6 @@ interface Registration {
   history?: string[];
 }
 
-interface ChartDataItem {
-  name: string;
-  Approved: number;
-  Pending: number;
-  Rejected: number;
-}
-
-interface RowSelectionConfig {
-  selectedRowKeys: React.Key[];
-  onChange: (keys: React.Key[]) => void;
-}
-
 const ClubSystem = () => {
   // --- STATE QUẢN LÝ DỮ LIỆU ---
   const [clubs] = useState<Club[]>([
