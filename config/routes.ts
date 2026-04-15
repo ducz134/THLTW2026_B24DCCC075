@@ -134,7 +134,7 @@
     },
 
     //////////////////////////////////////////
-    // BÀI THỰC HÀNH 06 (MỚI THÊM)
+    // BÀI THỰC HÀNH 06 
     {
         path: '/bai-thuc-hanh-06',
         name: 'Bài Thực Hành 06',
@@ -148,6 +148,23 @@
         ],
     },
 
+    //////////////////////////////////////////
+    // KIỂM TRA GIỮA KÌ
+    {
+        path: '/kiem-tra-giua-ki',
+        name: 'Kiểm Tra Giữa Kì',
+        icon: 'FileProtectOutlined',
+        routes: [
+            {
+                path: '/kiem-tra-giua-ki/quan-ly-don-hang',
+                name: 'Quản lý Đơn hàng',
+                component: './KiemTraGiuaKi', 
+            },
+        ],
+    },
+
+    //////////////////////////////////////////
+    // HỆ THỐNG
     {
         path: '/notification',
         routes: [
