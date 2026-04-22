@@ -149,6 +149,37 @@
     },
 
     //////////////////////////////////////////
+    // BÀI THỰC HÀNH 07 (ỨNG DỤNG BLOG)
+    {
+        path: '/bai-thuc-hanh-07',
+        name: 'Bài Thực Hành 07',
+        icon: 'ReadOutlined', 
+        routes: [
+            {
+                path: '/bai-thuc-hanh-07/home',
+                name: 'Trang chủ Blog',
+                component: './BaiThucHanh07/Home', 
+            },
+            {
+                path: '/bai-thuc-hanh-07/quan-ly-bai-viet',
+                name: 'Quản lý bài viết',
+                component: './BaiThucHanh07/ManagePosts', 
+            },
+            {
+                path: '/bai-thuc-hanh-07/quan-ly-the',
+                name: 'Quản lý thẻ',
+                component: './BaiThucHanh07/ManageTags', 
+            },
+            {
+                path: '/bai-thuc-hanh-07/post/:slug',
+                name: 'Chi tiết bài viết',
+                component: './BaiThucHanh07/PostDetail', 
+                hideInMenu: true, // Ẩn khỏi menu sidebar vì trang này cần truyền param slug
+            },
+        ],
+    },
+
+    //////////////////////////////////////////
     // KIỂM TRA GIỮA KÌ
     {
         path: '/kiem-tra-giua-ki',
