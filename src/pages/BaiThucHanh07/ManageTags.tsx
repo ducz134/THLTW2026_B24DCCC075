@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Table, Button, Space, Popconfirm, Modal, Form, Input } from 'antd';
-import { Tag } from './types.ts';
+import { Tag } from './types';
 
 const ManageTags: React.FC = () => {
   const [form] = Form.useForm();

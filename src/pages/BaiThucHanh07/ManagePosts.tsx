@@ -11,8 +11,9 @@ const ManagePosts: React.FC = () => {
   // Mock Data
   const [posts, setPosts] = useState<Post[]>([]); 
 
-  const handleDelete = (id: string) => {
+  const handleDelete = (id: string | number) => {
     // Logic xoá bài viết
+    setPosts(posts.filter(post => post.id !== id));
     console.log("Đã xoá bài viết:", id);
   };
 
@@ -77,7 +78,7 @@ const ManagePosts: React.FC = () => {
 
       <Modal
         title={editingPost ? "Sửa bài viết" : "Thêm bài viết mới"}
-        open={isModalVisible}
+        visible={isModalVisible}
         onOk={() => form.submit()}
         onCancel={() => setIsModalVisible(false)}
         width={800}

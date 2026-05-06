@@ -174,7 +174,7 @@
                 path: '/bai-thuc-hanh-07/post/:slug',
                 name: 'Chi tiết bài viết',
                 component: './BaiThucHanh07/PostDetail', 
-                hideInMenu: true, // Ẩn khỏi menu sidebar vì trang này cần truyền param slug
+                hideInMenu: true, 
             },
         ],
     },
@@ -190,6 +190,21 @@
                 path: '/kiem-tra-giua-ki/quan-ly-don-hang',
                 name: 'Quản lý Đơn hàng',
                 component: './KiemTraGiuaKi', 
+            },
+        ],
+    },
+
+    //////////////////////////////////////////
+    // BÀI THỰC HÀNH 09 (MỚI THÊM)
+    {
+        path: '/bai-thuc-hanh-09',
+        name: 'Bài Thực Hành 09',
+        icon: 'AppstoreOutlined',
+        routes: [
+            {
+                path: '/bai-thuc-hanh-09/quan-ly-cong-viec',
+                name: 'Quản lý công việc',
+                component: './BaiThucHanh09', 
             },
         ],
     },

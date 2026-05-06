@@ -13,7 +13,7 @@ function useDebounce<T>(value: T, delay: number): T {
   return debouncedValue;
 }
 
-const Home: React.FC = () => {
+const PostDetail: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const debouncedSearch = useDebounce(searchTerm, 300);
   const [selectedTag, setSelectedTag] = useState<string | null>(null);
@@ -24,6 +24,7 @@ const Home: React.FC = () => {
     // Gọi API fetch dữ liệu dựa trên debouncedSearch, selectedTag và currentPage
     console.log("Fetching data with:", { search: debouncedSearch, tag: selectedTag, page: currentPage });
     // Mock setPosts(...) ở đây
+    setPosts([]);
   }, [debouncedSearch, selectedTag, currentPage]);
 
   return (
